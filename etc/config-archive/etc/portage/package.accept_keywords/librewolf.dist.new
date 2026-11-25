@@ -1,0 +1,16 @@
+# required by librewolf (argument)
+=www-client/librewolf-160.0.1_p1 ~amd64
+# required by www-client/librewolf-160.0.1_p1::librewolf
+# required by librewolf (argument)
+=dev-libs/nss-3.134 ~amd64
+# required by media-libs/libheif-1.23.7::gentoo
+# required by dev-libs/hyprgraphics-0.6.0::hyproverlay
+# required by gui-apps/hyprlock-0.9.7::hyproverlay
+# required by gui-apps/illogical-impulse-widgets-1.0-r5::ii-dots
+# required by @selected
+# required by @world (argument)
+=media-libs/libaom-3.14.1 ~amd64
+# required by dev-libs/nss-3.134::gentoo
+# required by www-client/librewolf-160.0.1_p1::librewolf
+# required by librewolf (argument)
+=dev-libs/nspr-4.41 ~amd64

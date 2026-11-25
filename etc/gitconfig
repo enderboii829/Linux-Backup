@@ -1,0 +1,5 @@
+[safe]
+	directory = /var/db/repos/guru
+	directory = /var/db/repos/hyproverlay
+	directory = /var/db/repos/librewolf
+	directory = /var/db/repos/edgets

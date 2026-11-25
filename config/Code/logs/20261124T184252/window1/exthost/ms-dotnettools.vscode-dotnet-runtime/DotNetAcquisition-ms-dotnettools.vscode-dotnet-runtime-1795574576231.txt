@@ -1,0 +1,458 @@
+11/24/2026, 6:42:56 PM 240 AutomaticUpdateCheck
+Checking for updates after 300000. Last Update Date: 1970-01-01T00:00:00.000Z. Current Date: 2026-11-25T02:42:56.232Z
+
+11/24/2026, 6:42:56 PM 241 AutomaticUpdateCheck
+Commencing updates at 1795574576241 in 300000 ms.
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension TypeScriptTeam.jsts-chat-features for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.csharp for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.dotenv for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.mermaid-markdown-features for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.prompt for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.vscode-modern-icons for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension akamud.vscode-theme-onedark for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension batisteo.vscode-django for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension Catppuccin.catppuccin-vsc for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension Catppuccin.catppuccin-vsc-icons for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension Dart-Code.dart-code for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension Dart-Code.flutter for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension DavidAnson.vscode-markdownlint for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension docker.docker for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension donjayamanne.python-environment-manager for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension donjayamanne.python-extension-pack for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension dooez.alt-catppuccin-vsc for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension ecmel.vscode-html-css for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension formulahendry.code-runner for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension jeff-hykin.better-cpp-syntax for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension KevinRose.vsc-python-indent for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension MinecraftCommands.syntax-mcfunction for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension ms-azuretools.vscode-containers for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension ms-dotnettools.csdevkit for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension ms-dotnettools.csharp for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension ms-dotnettools.vscode-dotnet-runtime for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension ms-python.vscode-python-envs for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension ms-toolsai.vscode-jupyter-cell-tags for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension ms-toolsai.vscode-jupyter-slideshow for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.cmake-tools for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.cpp-devtools for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.cpptools-themes for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.live-server for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.makefile-tools for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.remote-explorer for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension nickdemayo.vscode-json-editor for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension njpwerner.autodocstring for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension openai.codex-audio for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension ratquaza.recipe-creator for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension Rickaym.manim-sideview for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension ritwickdey.LiveServer for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension rust-lang.rust-analyzer for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension SPGoding.datapack-language-server for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension teabyii.ayu for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension thang-nm.catppuccin-perfect-icons for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension thang-nm.flow-icons for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension tonybaloney.vscode-pets for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension twxs.cmake for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension visualstudiotoolsforunity.vstuc for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-gradle for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-debug for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-dependency for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-pack for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-test for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-maven for .NET installation requests
+
+11/24/2026, 6:42:56 PM 242 DotnetVSCodeExtensionFound
+true
+Checking extension wholroyd.jinja for .NET installation requests
+
+11/24/2026, 6:42:59 PM 63 DotnetVSCodeExtensionChange
+true
+A change was detected in the extensions. Installing .NET for new extensions.
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension TypeScriptTeam.jsts-chat-features for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.csharp for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.dotenv for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.mermaid-markdown-features for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.prompt for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.vscode-modern-icons for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension akamud.vscode-theme-onedark for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension batisteo.vscode-django for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension Catppuccin.catppuccin-vsc for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension Catppuccin.catppuccin-vsc-icons for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension Dart-Code.dart-code for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension Dart-Code.flutter for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension DavidAnson.vscode-markdownlint for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension docker.docker for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension donjayamanne.python-environment-manager for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension donjayamanne.python-extension-pack for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension dooez.alt-catppuccin-vsc for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension ecmel.vscode-html-css for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension formulahendry.code-runner for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension jeff-hykin.better-cpp-syntax for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension KevinRose.vsc-python-indent for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension MinecraftCommands.syntax-mcfunction for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension ms-azuretools.vscode-containers for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension ms-dotnettools.csdevkit for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension ms-dotnettools.csharp for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension ms-dotnettools.vscode-dotnet-runtime for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension ms-python.vscode-python-envs for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension ms-toolsai.vscode-jupyter-cell-tags for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension ms-toolsai.vscode-jupyter-slideshow for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.cmake-tools for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.cpp-devtools for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.cpptools-themes for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.live-server for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.makefile-tools for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.remote-explorer for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension nickdemayo.vscode-json-editor for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension njpwerner.autodocstring for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension openai.codex-audio for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension ratquaza.recipe-creator for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension Rickaym.manim-sideview for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension ritwickdey.LiveServer for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension rust-lang.rust-analyzer for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension SPGoding.datapack-language-server for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension teabyii.ayu for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension thang-nm.catppuccin-perfect-icons for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension thang-nm.flow-icons for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension tonybaloney.vscode-pets for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension twxs.cmake for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension visualstudiotoolsforunity.vstuc for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-gradle for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-debug for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-dependency for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-pack for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-test for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-maven for .NET installation requests
+
+11/24/2026, 6:42:59 PM 64 DotnetVSCodeExtensionFound
+true
+Checking extension wholroyd.jinja for .NET installation requests
+

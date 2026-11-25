@@ -1,0 +1,35 @@
+This is a revocation certificate for the OpenPGP key:
+
+pub   rsa3072 2026-11-20 [SCEAR]
+      15AF7751AE2421785404F3CFD06895B7BF698F6E
+uid          Portage Local Trust Key (local signing only) <portage@localhost>
+
+A revocation certificate is a kind of "kill switch" to publicly
+declare that a key shall not anymore be used.  It is not possible
+to retract such a revocation certificate once it has been published.
+
+Use it to revoke this key in case of a compromise or loss of
+the secret key.  However, if the secret key is still accessible,
+it is better to generate a new revocation certificate and give
+a reason for the revocation.  For details see the description of
+of the gpg command "--generate-revocation" in the GnuPG manual.
+
+To avoid an accidental use of this file, a colon has been inserted
+before the 5 dashes below.  Remove this colon with a text editor
+before importing and publishing this revocation certificate.
+
+:-----BEGIN PGP PUBLIC KEY BLOCK-----
+Comment: This is a revocation certificate
+
+iQHNBCABCAA3FiEEFa93Ua4kIXhUBPPP0GiVt79pj24FAmr/r1wWIwQVr3dRriQh
+eFQE88/QaJW3v2mPbgIdAAAKCRDQaJW3v2mPbqshC/9UXRSNPnW9aJsMwZySVwrm
+tD1Joycqb5EMMMXJ5E2e8+aFpQewDUK0YyQbYfLiZ35SBkDANDrlI/nCWxl/656Z
+lWRQB/igqzQhpXP355MdKLU90yJaJiBBqjJvhHEl665QmHfx7iKOOptsC2G0gWGy
+7Yu4EvQjFTBafCtY4VuwBap59cZFjxbvpfmTs3C9N7Mmuw9QoBnU0Ya58mQA4PpP
+IHEpk3CPrRM8dlw6JWr9klt3rkRLGkTT1vjM/FyxBIB0teB11EP58dOLYYbybF7T
+WJuvQYRxj69Sfzu3DkcNT0YOcbWHok/NBVoF6BgOnnSjpqklDujwN4JbOZjJjxiZ
+obxlonMlPUr0679m5VLnVb/qIdM77GJj+EzZUogEEIojH3468Vnx53Hrayl9gKYf
+/DS/Jb80hBgushxImmJg0i5LbaXz6EUf9Wj1U9TyZ0Z04uhfnjbSGwhNy1RcKrwf
+TePK4tJGC2Ycdf0fngmbFagVLHhwaKJulTuxQgnfqRQ=
+=Wh5K
+-----END PGP PUBLIC KEY BLOCK-----

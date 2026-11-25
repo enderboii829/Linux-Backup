@@ -1,0 +1,32 @@
+# Sensitive system & auth files
+etc/shadow*
+etc/gshadow*
+etc/passwd-
+etc/group-
+etc/ssh/ssh_host_*
+etc/NetworkManager/system-connections/*
+etc/ssl/private/*
+
+# Heavy caches, databases, and browser data inside ~/.config
+config/**/Cache/
+config/**/CachedData/
+config/**/Code Cache/
+config/**/GPUCache/
+config/**/ShaderCache/
+config/**/Crashpad/
+config/**/blob_storage/
+config/**/IndexedDB/
+config/**/Local Storage/
+config/**/Session Storage/
+config/chromium/
+config/google-chrome/
+config/BraveSoftware/
+config/discord/
+config/spotify/
+config/gh/hosts.yml
+*.log
+*.tmp
+*.sqlite
+*.db
+config/Code/CachedExtensionVSIXs/
+config/Code/User/workspaceStorage/

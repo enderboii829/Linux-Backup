@@ -1,0 +1,4 @@
+sys-auth/polkit -gtk
+# required by sys-boot/os-prober-1.85::gentoo
+# required by os-prober (argument)
+>=sys-boot/grub-2.16-r1 mount

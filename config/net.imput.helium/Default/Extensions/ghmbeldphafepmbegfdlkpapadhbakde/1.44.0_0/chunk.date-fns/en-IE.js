@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkproton_pass_extension=globalThis.webpackChunkproton_pass_extension||[]).push([["date-fns/en-IE"],{25805(e,t,a){var n=a(42373),o=a(66658),s=a(45818),i=a(53278),r=a(33585),l={code:"en-IE",formatDistance:n.A,formatLong:r.A,formatRelative:o.A,localize:s.A,match:i.A,options:{weekStartsOn:1,firstWeekContainsDate:4}};a.d(t,["default",0,l])}}]);

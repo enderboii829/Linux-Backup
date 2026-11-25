@@ -1,0 +1,126 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "fe93ab9e418c9a9957e41b0d43fb069634fc190a3df14db7586f0c3174bae3af",
+    "telemetry.devDeviceId": "11adc01d-7c6e-494f-a132-d9268fbdbfea",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [],
+        "emptyWindows": [
+            {
+                "backupFolder": "1795550582886"
+            }
+        ]
+    },
+    "windowControlHeight": 30,
+    "profileAssociations": {
+        "workspaces": {},
+        "emptyWindows": {
+            "1795550582886": "__default__profile__"
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "backupPath": "/home/vishruth/.config/Code/Backups/1795550582886",
+            "uiState": {
+                "mode": 0,
+                "x": 16,
+                "y": 10,
+                "width": 1920,
+                "height": 1080,
+                "alwaysOnTop": false
+            }
+        },
+        "openedWindows": []
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#1e1e2e",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cdd6f4",
+            "background": "#1e1e2e",
+            "editorBackground": "#1e1e2e",
+            "titleBarBackground": "#11111b",
+            "titleBarInactiveBackground": "#11111b",
+            "titleBarBorder": "rgba(0, 0, 0, 0)",
+            "activityBarBackground": "#11111b",
+            "activityBarBorder": "rgba(0, 0, 0, 0)",
+            "modernActivityBarBackground": "#11111b",
+            "modernActivityBarInactiveBackground": "#11111b",
+            "modernActivityBarBorder": "#333444",
+            "modernPanelBorder": "#333444",
+            "modernUIShellBackground": "#11111b",
+            "modernUIInactiveShellBackground": "#11111b",
+            "sideBarBackground": "#181825",
+            "sideBarBorder": "rgba(0, 0, 0, 0)",
+            "panelBackground": "#1e1e2e",
+            "editorGroupBorder": "#585b70",
+            "editorBorder": "#333444",
+            "surfaceBackground": "#181825",
+            "surfaceBorder": "#333444",
+            "agentsPanelBackground": "#181825",
+            "agentsPanelBorder": "rgba(205, 214, 244, 0.15)",
+            "statusBarBackground": "#11111b",
+            "statusBarBorder": "rgba(0, 0, 0, 0)",
+            "statusBarNoFolderBackground": "#11111b"
+        },
+        "layoutInfo": {
+            "sideBarSide": "right",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 30,
+            "activityBarWidth": 0,
+            "sideBarWidth": 0,
+            "auxiliaryBarWidth": 300,
+            "statusBarHeight": 28,
+            "windowBorder": false,
+            "modernUI": true,
+            "modernUICompact": false,
+            "panelSpacing": 4,
+            "partBounds": {
+                "auxiliaryBar": {
+                    "top": 30,
+                    "left": 4,
+                    "width": 296,
+                    "height": 961,
+                    "cornerRadius": 8,
+                    "outerEdges": {
+                        "left": true,
+                        "right": false,
+                        "top": true,
+                        "bottom": true
+                    }
+                },
+                "editor": {
+                    "top": 30,
+                    "left": 304,
+                    "width": 1600,
+                    "height": 961,
+                    "cornerRadius": 8,
+                    "outerEdges": {
+                        "left": false,
+                        "right": true,
+                        "top": true,
+                        "bottom": true
+                    }
+                }
+            }
+        }
+    },
+    "userDataProfiles": [
+        {
+            "location": "builtin/agents",
+            "name": "Agents",
+            "useDefaultFlags": {
+                "settings": true,
+                "keybindings": true,
+                "prompts": true,
+                "mcp": true,
+                "languageModels": true,
+                "snippets": true,
+                "tasks": true,
+                "extensions": true
+            }
+        }
+    ]
+}

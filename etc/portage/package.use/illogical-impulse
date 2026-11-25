@@ -1,0 +1,67 @@
+media-sound/cava pipewire -pulseaudio
+media-video/pipewire sound-server
+dev-libs/libdbusmenu gtk3
+
+net-misc/curl ssl
+net-misc/wget ssl
+
+x11-terms/kitty wayland
+media-fonts/nerdfonts jetbrainsmono
+
+gui-wm/hyprland X guiutils
+
+gnome-base/gnome-keyring pam ssh-agent
+net-misc/networkmanager concheck tools wifi
+
+sys-apps/xdg-desktop-portal-gtk wayland
+
+gui-libs/gtk introspection wayland
+gui-libs/libadwaita introspection
+net-libs/libsoup introspection ssl
+dev-libs/libportal gtk
+
+app-text/tesseract png
+gui-apps/wf-recorder pipewire
+
+dev-qt/qt5compat icu qml
+dev-qt/qtbase X cups dbus gui icu libproxy opengl vulkan wayland
+dev-qt/qtdeclarative network opengl ssl svg vulkan wayland
+dev-qt/qtmultimedia dbus ffmpeg opengl pipewire qml vulkan wayland
+dev-qt/qtpositioning geoclue qml
+dev-qt/qttools qdbus opengl vulkan
+
+gui-apps/fuzzel png svg
+media-gfx/imagemagick xml
+
+dev-cpp/cpptrace unwind
+############ Additional needed useflags
+x11-libs/cairo X
+dev-cpp/cairomm X
+dev-python/pycairo X
+media-libs/libglvnd X
+x11-libs/libxkbcommon X
+media-libs/libpulse X
+media-plugins/alsa-plugins pulseaudio
+kde-frameworks/kcoreaddons dbus
+kde-frameworks/prison qml
+kde-frameworks/kguiaddons X dbus wayland
+kde-frameworks/kidletime X wayland
+kde-frameworks/kwindowsystem X wayland
+kde-frameworks/kimageformats avif
+kde-frameworks/kconfig dbus qml
+kde-frameworks/sonnet qml
+x11-base/xwayland libei
+sys-apps/dbus X
+sys-libs/zlib minizip
+dev-qt/qtquick3d opengl vulkan
+media-video/ffmpeg X bzip2 dav1d drm fontconfig gnutls gpl libass opencl opengl openh264 opus postproc svg truetype vaapi vpx vulkan x264 x265 xml zlib
+media-video/ffmpeg-compat x264
+media-libs/leptonica jpeg png zlib tiff webp
+media-libs/libva X wayland
+app-text/xmlto text
+app-crypt/gcr gtk
+media-video/vlc wayland ogg dbus mp3
+dev-libs/qcoro dbus qml
+media-libs/freetype harfbuzz
+media-libs/mesa wayland 
+x11-libs/gtk+ wayland

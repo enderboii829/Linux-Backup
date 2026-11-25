@@ -1,0 +1,33 @@
+--- a/src/nautilus-sidebar.c
++++ b/src/nautilus-sidebar.c
+@@ -713,14 +713,6 @@
+         g_object_unref (start_icon);
+     }
+ 
+-    start_icon = g_themed_icon_new_with_default_fallbacks ("starred-symbolic");
+-    add_place (sidebar, NAUTILUS_SIDEBAR_ROW_BUILT_IN,
+-               NAUTILUS_SIDEBAR_SECTION_DEFAULT_LOCATIONS,
+-               _("Starred"), start_icon, NULL, SCHEME_STARRED ":///",
+-               NULL, NULL, NULL, NULL, 0,
+-               _("Starred Files"));
+-    g_object_unref (start_icon);
+-
+     /* desktop */
+     if (sidebar->show_desktop)
+     {
+@@ -738,15 +730,6 @@
+         }
+     }
+ 
+-    /* Network view */
+-    start_icon = g_themed_icon_new_with_default_fallbacks (ICON_NAME_NETWORK_VIEW);
+-    add_place (sidebar, NAUTILUS_SIDEBAR_ROW_BUILT_IN,
+-               NAUTILUS_SIDEBAR_SECTION_DEFAULT_LOCATIONS,
+-               _("Network"), start_icon, NULL, SCHEME_NETWORK_VIEW ":///",
+-               NULL, NULL, NULL, NULL, 0,
+-               _("Open Network Locations"));
+-    g_object_unref (start_icon);
+-
+     /* Trash */
+     if (sidebar->show_trash)
+     {

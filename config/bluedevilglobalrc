@@ -1,0 +1,8 @@
+[Adapters]
+18:93:41:67:34:E0_powered=true
+
+[Devices]
+connectedDevices=DA:D7:D4:73:55:3B
+
+[General]
+launchState=enable

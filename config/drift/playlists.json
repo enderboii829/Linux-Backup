@@ -1,0 +1,84 @@
+{
+  "playlists": {
+    "Liked Songs": [
+      {
+        "id": "U0TXIXTzJEY",
+        "title": "il vento d'oro",
+        "artist": "Yugo Kanno",
+        "artists": [
+          "Yugo Kanno"
+        ],
+        "album": "JOJO'S BIZARRE ADVENTURE -Golden Wind O.S.T vol.1 Overture",
+        "duration": 296
+      },
+      {
+        "id": "AFZFhMyiSZ8",
+        "title": "Dance with STEEL BALL RUN",
+        "artist": "Yugo Kanno",
+        "artists": [
+          "Yugo Kanno"
+        ],
+        "album": "Dance with STEEL BALL RUN",
+        "duration": 288
+      },
+      {
+        "id": "X34igEEtrac",
+        "title": "Nothing Can Be Explained (vocal ver.) - Nothing Can Be Explained (Vocal Version)",
+        "artist": "Shiro SAGISU",
+        "artists": [
+          "Shiro SAGISU"
+        ],
+        "album": "TV Animation BLEACH Original Soundtrack 1",
+        "duration": 208
+      },
+      {
+        "id": "uUaexHgTsUU",
+        "title": "SPIN",
+        "artist": "Kroi",
+        "artists": [
+          "Kroi"
+        ],
+        "album": "SPIN",
+        "duration": 306
+      },
+      {
+        "id": "3oeQleJ77fU",
+        "title": "Christmas Kids",
+        "artist": "ROAR",
+        "artists": [
+          "ROAR"
+        ],
+        "album": "I Can't Handle Change",
+        "duration": 137
+      },
+      {
+        "id": "uz9NT98_ulk",
+        "title": "BLOODY STREAM",
+        "artist": "Coda",
+        "artists": [],
+        "album": "BLOODY STREAM",
+        "duration": 262
+      },
+      {
+        "id": "7JEjQG4-tpU",
+        "title": "Number One - Bankai (feat. Hazel Fernandes)",
+        "artist": "Shiro SAGISU",
+        "artists": [
+          "Shiro SAGISU"
+        ],
+        "album": "Number One - Bankai",
+        "duration": 277
+      },
+      {
+        "id": "Z9Onb_z0XPI",
+        "title": "Clavar La Espada",
+        "artist": "Shiro SAGISU",
+        "artists": [
+          "Shiro SAGISU"
+        ],
+        "album": "TV Animation BLEACH Original Soundtrack 3",
+        "duration": 220
+      }
+    ]
+  }
+}
